@@ -64,8 +64,10 @@
                     <span style='color:var(--primary-color);font-weight: bolder;'>Human-Computer Interaction</span>,
                     especially 
                     <span style='color:var(--primary-color);font-weight: bolder;'>augmented reality and accessibility</span>. 
-                    I design and develop AR technology to automatically recognize surrounding visual information that cannot be easily perceived by people with low vision, 
-                    and generate suitable multi-modal feedback to enhance their perceptual abilities in various daily tasks.
+                    I design and build mixed-initiative AI systems that both respond to users' inquiries and proactively intervene when appropriate. 
+                    By coordinating visual augmentations with audio narration, I aim to create intelligent systems that help people perceive, interpret, and interact with their surroundings more accessibly.
+                    <!-- I design and develop AR technology to automatically recognize surrounding visual information that cannot be easily perceived by people with low vision, 
+                    and generate suitable multi-modal feedback to enhance their perceptual abilities in various daily tasks. -->
                   </p>
                   <!-- <p class="paragraph">
                     <span style='color:var(--primary-color);font-weight: bolder;'>Looking for research internship for Summer 2025!</span>

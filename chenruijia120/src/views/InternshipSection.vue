@@ -18,7 +18,7 @@
             Advised by Dr. Jessica Van Brummelen and Prof. Gabriel Brostow, May 2025 -- September 2025
             </p>
             <p class="research-content">
-              Worked on designing AI agent-based AR phone applications for blind and low vision users. Co-first author paper to be appeared in CHI'26.
+              Worked on designing AI agent-based AR phone applications for blind and low vision users (output paper: CHI '26).
             </p>
         </el-card>
     </div>

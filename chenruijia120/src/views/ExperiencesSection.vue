@@ -19,7 +19,9 @@
             Advised by Prof. Yuntao Wang and Prof. Yukang Yan, December 2020 -- August 2023
             </p>
             <p class="research-content">
-              Worked on designing systems to understand people's behavior and intentions through their physiological signals, including eye gaze and EEG data.
+              Worked on designing systems to understand people's behavior and intentions through their physiological signals, including eye gaze and EEG data.  <br/>
+              Worked on quantifying the probability of users noticing the movement inconsistency and redirection in virtual reality (output paper: IMWUT' 24, CHI '25).
+              
             </p>
 
             <el-divider></el-divider>
@@ -34,9 +36,9 @@
               Designed clutch-free techniques for list scrolling on smartphones to reach higher interaction efficiency and lower effort in screen scrolling scenarios.
             </p>
 
-            <el-divider></el-divider>
+            <!-- <el-divider></el-divider> -->
 
-            <p class="research">
+            <!-- <p class="research">
             Research Intern | 2021 Access Computing Summer Program, University of Washington & Tsinghua University & Microsoft
             </p>
             <p class="research-time">
@@ -45,7 +47,7 @@
             <p class="research-content">
               Quantified the probability of users noticing the movement inconsistency in virtual reality. <br/>
               Output paper: Modeling the Noticeability of User-Avatar Movement Inconsistency for Sense of Body Ownership Intervention.
-            </p>
+            </p> -->
         </el-card>
     </div>
   </template>
