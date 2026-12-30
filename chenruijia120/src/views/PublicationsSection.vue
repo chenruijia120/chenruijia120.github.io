@@ -43,6 +43,9 @@
                 <p class="project-author">
                   <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Tianyi Zhang, Sanbrita Mondal, Yukang Yan, Yuhang Zhao
                 </p>
+                <p class="project-summary">
+                  Compared head, gaze, and finger pointing to understand how people with low vision select objects in AR while seated or walking.
+                </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
               </el-row>
@@ -50,6 +53,33 @@
             </div> -->
 
             
+
+            <div v-show="pubFilter === 'all' || pubFilter === 'full' || pubFilter === 'gaze'">
+              <el-row>
+              <el-col v-if="isDesktop" :span="8" class="pub-images">
+                <el-image :src="srcTMLR2026" style="padding-top: 3%;padding-bottom: 5%;" 
+                alt="The figure shows six consecutive frames from a coffee-making experiment, comparing exocentric and egocentric views, ground-truth gaze points, and gaze prediction heatmaps from GLC* and ARGaze. As the participant stirs coffee and withdraws the stirring tool, GLC* predictions drift toward the moving hands, highlighted by orange ellipses, while ARGaze maintains more stable predictions on the coffee cup, demonstrating greater robustness to hand and tool distractors." 
+                class="zoomable-image" tabindex="0" @click.native="openImagePreview($event)" @keydown.enter.native="openImagePreview($event)" @keydown.space.native.prevent="openImagePreview($event)"></el-image>
+              </el-col>
+              <el-col :span="isDesktop ? 15 : 24" style="margin-left: 2%;">
+                <p class="project-title">
+                  ARGaze: Autoregressive Transformers for Online Egocentric Gaze Estimation
+                </p>
+                <p class="project-conference">Transactions on Machine Learning Research (TMLR)
+                  &nbsp; <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://openreview.net/pdf?id=IEoQd2RT1m" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
+                </p>
+                <p class="project-author">
+                  Jia Li, Wenjie Zhao, Yuheng Wu, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Bolin Lai, Shijian Deng, Jon E. Froehlich, Yuhang Zhao, Yapeng Tian
+                </p>
+                <p class="project-summary">
+A bounded-memory causal transformer for online egocentric gaze estimation that uses recent gaze predictions to retrieve cached visual evidence while grounding each prediction in the current frame.
+               </p>
+                <div style="margin-top:2% ;"></div>
+              </el-col>
+              </el-row>
+            <el-divider></el-divider>
+            </div>
+
 
 
             
@@ -65,14 +95,16 @@
                 <p class="project-title">
                   Demonstration of VisiAgent: A Mixed Reality Agent with Visual Reference and Guidance for People with Low Vision
                 </p>
-                <p class="project-conference">To appear at UIST '26 Adjunct
-                <!-- <p class="project-conference">Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26 Adjunct) -->
-                  <!-- &nbsp;
-                  <span style="color:rgb(45, 45, 45) ;"><a href="https://www.youtube.com/watch?v=M0kIoho02hM" style="color:rgb(45, 45, 45) ;" target="_blank">[Presentation]</a></span> 
-                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/10.1145/3772318.3790589" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span> -->
+                <p class="project-conference">Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26 Adjunct)
+                  &nbsp;
+                  <span style="color:rgb(45, 45, 45) ;"><a href="https://drive.google.com/file/d/1wVtr4yZG3930O6t8sxCDQFzvqm5fyZyC/view?usp=sharing" style="color:rgb(45, 45, 45) ;" target="_blank">[Demo]</a></span> 
+                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/full/10.1145/3830397.3842446" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
                 </p>
                 <p class="project-author">
                   <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Yuhang Zhao
+                </p>
+                <p class="project-summary">
+                  A mixed-initiative agent in augmented reality that provides visual-reference grounding and multimodal feedback coordination for people with low vision. 
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -93,14 +125,16 @@
                 <p class="project-title">
                   Demonstration of ScoreSight: Real-time Piano Music Reading Support for People with Decreased Central Vision
                 </p>
-                <p class="project-conference">To appear at UIST '26 Adjunct
-                <!-- <p class="project-conference">Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26 Adjunct) -->
-                  <!-- &nbsp;
-                  <span style="color:rgb(45, 45, 45) ;"><a href="https://www.youtube.com/watch?v=M0kIoho02hM" style="color:rgb(45, 45, 45) ;" target="_blank">[Presentation]</a></span> 
-                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/10.1145/3772318.3790589" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span> -->
+                <p class="project-conference">Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26 Adjunct)
+                  &nbsp;
+                  <!-- <span style="color:rgb(45, 45, 45) ;"><a href="https://www.youtube.com/watch?v=M0kIoho02hM" style="color:rgb(45, 45, 45) ;" target="_blank">[Presentation]</a></span>  -->
+                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/full/10.1145/3830397.3842491" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
                 </p>
                 <p class="project-author">
                   Tianyi Zhang, Yihan Wu, Varun Ganesh, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>†, Yuhang Zhao
+                </p>
+                <p class="project-summary">
+                  A music reading system that combines real-time score following with adaptive visual guidance to support score reading during live piano performance for musicians with decreased central vision.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -129,6 +163,9 @@
                 <p class="project-author">
                   <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>*, Yuheng Wu*, Charlie Houseago, Filipe Gaspar, Filippo Aleotti, Dorian Gálvez-López, Oliver Johnston, Diego Mazala, Guillermo Garcia-Hernando, Maryam Bandukda, Gabriel Brostow, Jessica Van Brummelen
                 </p>
+                <p class="project-summary">
+                A voice-based mobile AR application that combines LLMs and visual positioning systems (VPS) to help blind and low-vision users place in-situ annotations and navigate to precise locations.
+                </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
               </el-row>
@@ -145,13 +182,16 @@
                 <p class="project-title">
                   What to Distinguish and How? Opportunities and Challenges of Augmenting Multiple, Cluttered Objects in Complex Scenes for People with Low Vision
                 </p>
-                <p class="project-conference">To appear at ASSETS '26
+                <p class="project-conference">Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26)
                   &nbsp;
                   <!-- <span style="color:rgb(45, 45, 45) ;"><a href="https://www.youtube.com/watch?v=M0kIoho02hM" style="color:rgb(45, 45, 45) ;" target="_blank">[Presentation]</a></span>  -->
-                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://arxiv.org/abs/2607.10902" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
+                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/10.1145/3797867.3828974" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
                 </p>
                 <p class="project-author">
                   Yuheng Wu, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Jaewook Lee, Jia Li, Kexin Zhang, Meng Fong Lio, and Weibing Wang, Sanbrita Mondal, Jon E. Froehlich, Yapeng Tian, Yuhang Zhao
+                </p>
+                <p class="project-summary">
+                  Investigated how highlighting objects by importance in AR affects attention and scene recall for people with low vision in cluttered environments.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -169,13 +209,16 @@
                 <p class="project-title">
                   Toward Inclusive Programming Support for Novice Programmers with Dyslexia: Insights from a Comparative Study
                 </p>
-                <p class="project-conference">To appear at ASE '26
+                <p class="project-conference">Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)
                   &nbsp;
                   <!-- <span style="color:rgb(45, 45, 45) ;"><a href="https://www.youtube.com/watch?v=M0kIoho02hM" style="color:rgb(45, 45, 45) ;" target="_blank">[Presentation]</a></span>  -->
-                  <!-- <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://arxiv.org/abs/2607.10902" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span> -->
+                  <span style="color:rgb(45, 45, 45) ;">&ensp;<a href="https://dl.acm.org/doi/abs/10.1145/3832783.3834414" style="color:rgb(45, 45, 45) ;" target="_blank">[Paper]</a></span>
                 </p>
                 <p class="project-author">
                   Zihan Fang, Janice Chung, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Marcia Barnes, Yuhang Zhao, Yu Huang
+                </p>
+                <p class="project-summary">
+                  Conducted an eye-tracking study with 24 novice programmers to examine how dyslexia affects comprehension of code and English prose.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -202,6 +245,9 @@
                 <p class="project-author">
                   Ru Wang, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Anqiao Erica Cai, Zhiyuan Li, Sanbrita Mondal, Yuhang Zhao
                 </p>
+                <p class="project-summary">
+                  Combined eye tracking with retrospective interviews to characterize five visual intents and their associated gaze patterns in people with low vision.
+                </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
               </el-row>
@@ -224,6 +270,9 @@
                 </p>
                 <p class="project-author">
                   Hanxiu 'Hazel' Zhu, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Yuhang Zhao
+                </p>
+                <p class="project-summary">
+                  A video interface that helps viewers with ADHD reduce distractions by customizing audio, layout, and captions.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -251,6 +300,9 @@
                 </p>
                 <p class="project-author">
                   <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Junru Jiang, Pragati Maheshwary, Brianna R Cochran, Yuhang Zhao
+                </p>
+                <p class="project-summary">
+                  An AR interface that combines hallway overviews with in-situ landmark labels to support indoor navigation and mental map construction for people with low vision.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -280,6 +332,9 @@
                 <p class="project-author">
                   Zhipeng Li, Yishu Ji, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Tianqi Liu, Yuntao Wang, Yuanchun Shi, Yukang Yan
                 </p>
+                <p class="project-summary">
+                  Developed a model that uses gaze responses to visual stimuli to predict whether users notice changes to their avatars' movements in VR.
+                </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
               </el-row>
@@ -304,6 +359,9 @@
                 </p>
                 <p class="project-author">
                   Daniel Killough*, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>*, Yuhang Zhao, Bilge Mutlu
+                </p>
+                <p class="project-summary">
+                  Examined how people adjust their handwriting when virtual guides drift out of alignment with physical paper in mixed reality.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -332,6 +390,9 @@
                 <p class="project-author">
                   Kexin Zhang, Brianna R Cochran, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Lance Hartung, Bryce Sprecher, Ross Tredinnick, Kevin Ponto, Suman Banerjee, Yuhang Zhao
                 </p>
+                <p class="project-summary">
+                  Interviewed 26 first responders to identify role-specific needs and inform the design of AR headsets for emergency response.
+                </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
               </el-row>
@@ -355,6 +416,9 @@
                 </p>
                 <p class="project-author">
                   Zhipeng Li, Yu Jiang, Yihao Zhu, <span style="font-weight:bolder; text-decoration: underline;">Ruijia Chen</span>, Ruolin Wang, Yuntao Wang, Yukang Yan, Yuanchun Shi
+                </p>
+                <p class="project-summary">
+                  Modeled how far an avatar's arm can rotate at the shoulder and elbow before users notice a mismatch with their own movements in VR.
                 </p>
                 <div style="margin-top:2% ;"></div>
               </el-col>
@@ -404,6 +468,7 @@
         srcArxiv:require('@/assets/arxiv2026.png'),
         srcVisiAgentDemo:require('@/assets/VisiAgentDemo.png'),
         srcScoreSightDemo:require('@/assets/ScoreSightDemo.png'),
+        srcTMLR2026:require('@/assets/TMLR2026.png'),
         windowWidth: document.documentElement.clientWidth,
         windowHeight: document.documentElement.clientHeight,
       };

@@ -85,9 +85,21 @@
               <el-scrollbar class="scroll-box-el" tabindex="0" style="padding-top: 0%;margin-top: 0%;" :always="true">
               <ul class="news-list" style="padding-top: 1%;margin: 0%;padding-left: 2%;padding-right: 2%;padding-bottom: 1%;">
                 <li class="news-item">
+                  <span class="news-date">Nov 23rd, 2026</span>
+                  <span class="news-text">
+                    I am honored to receive the <a href="https://vision.wisc.edu/funding_opportunities/kenzi-valentyn-awards/recipients/" style='color:var(--link-color)' target="_blank">2026 Kenzi Valentyn Research Award</a> from McPherson Eye Research Institute! I will continue to work on my research on designing mixed-initiative AI systems for people with low vision.
+                  </span>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Nov 3rd, 2026</span>
+                  <span class="news-text">
+                    Presented the <a href="https://drive.google.com/file/d/1wVtr4yZG3930O6t8sxCDQFzvqm5fyZyC/view" style='color:var(--link-color)' target="_blank">VisiAgent</a> demo at UIST '26 in Detroit, MI! I am excited to share our work with the community. I am also happy to be serving as a student volunteer at UIST '26!
+                  </span>
+                </li>
+                <li class="news-item">
                   <span class="news-date">Aug 15th, 2026</span>
                   <span class="news-text">
-                    Two demos accepted to UIST '26! I am excited to be presenting VisiAgent and to see ScoreSight accepted, marking my first time serving in a mentoring role on a paper.
+                    Two demos accepted to UIST '26! I am excited to be presenting <a href="https://dl.acm.org/doi/full/10.1145/3830397.3842446" style='color:var(--link-color)' target="_blank">VisiAgent</a> and to see <a href="https://dl.acm.org/doi/full/10.1145/3830397.3842491" style='color:var(--link-color)' target="_blank">ScoreSight</a> accepted, marking my first time serving in a mentoring role on a paper.
                   </span>
                 </li>
                 <li class="news-item">
@@ -111,13 +123,13 @@
                 <li class="news-item">
                   <span class="news-date">Mar 8th, 2026</span>
                   <span class="news-text">
-                    <a href="https://arxiv.org/pdf/2603.08837">NaviNote</a> received Best Paper Honorable Mention Award at CHI '26!
+                    <a href="https://dl.acm.org/doi/10.1145/3772318.3790589" style='color:var(--link-color)' target="_blank">NaviNote</a> received Best Paper Honorable Mention Award at CHI '26!
                   </span>
                 </li>
                 <li class="news-item">
                   <span class="news-date">Jan 15th, 2026</span>
                   <span class="news-text">
-                    <a href="https://arxiv.org/pdf/2603.08837">NaviNote</a>, my internship project at Niantic Spatial, has been accepted to CHI '26!
+                    <a href="https://dl.acm.org/doi/10.1145/3772318.3790589" style='color:var(--link-color)' target="_blank">NaviNote</a>, my internship project at Niantic Spatial, has been accepted to CHI '26!
                   </span>
                 </li>
                 <li class="news-item">
@@ -279,6 +291,7 @@ export default {
   :root {
     --primary-color: #660066;
     --text-color: darkslategrey;
+    --project-summary-color: rgb(0, 0, 0);
     --secondary-text-color: rgb(37, 37, 37);
     --dark-grey:rgb(91, 91, 91);
     --link-color: #4d2179;
@@ -368,6 +381,16 @@ export default {
     font-family:'Times New Roman', Times, serif;
   }
   
+  .project-summary {
+    margin: 0.5em 0 0;
+    font-size: medium;
+    line-height: 1.5;
+    text-align: left;
+    font-family:'Times New Roman', Times, serif;
+    color: var(--project-summary-color);
+  }
+
+  
   .research{
     font-size: large;
     font-weight:500;
@@ -406,8 +429,6 @@ export default {
     padding-left: 5%;
     padding-right:5%;
   }
-
-  
 
   #projects{
     padding-left: 50px;

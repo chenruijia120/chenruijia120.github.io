@@ -5,12 +5,19 @@
         </h5>
         <el-card class="box-card" id="services">
             <p class="service_para">
-              Reviewer: IJHCI, TACCESS, UIST '26, NordiCHI '26, MobileHCI '26, CHI '26, ISMAR '26&24, IMWUT '24; CHI '26 poster, ICCV '25 workshop, CSCW '25 poster, SIGGRAPH '24 poster, CHI '24 LBW
+              Reviewer: IJHCI, TACCESS, CHI '27, UIST '26, NordiCHI '26, MobileHCI '26, CHI '26, ISMAR '26&24, IMWUT '24; CHI '26 poster, ICCV '25 workshop, CSCW '25 poster, SIGGRAPH '24 poster, CHI '24 LBW
             <!-- Reviewer: IMWUT'24, ISMAR'24, SIGGRAPH'24 poster, CHI'24 LBW -->
             </p>
             <el-divider></el-divider>
             <p class="service_para">
-              Student volunteer: CHI '25
+              Student volunteer: UIST '26, CHI '25
+            </p>
+            <el-divider></el-divider>
+            <p class="research">
+            Teaching Assistant for CS620 (Computer Sciences Capstone Course) | University of Wisconsin-Madison
+            </p>
+            <p class="research-time">
+            Fall 2026
             </p>
             <el-divider></el-divider>
             <p class="research">

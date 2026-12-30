@@ -20,7 +20,7 @@
             </p>
             <p class="research-content">
               Worked on designing systems to understand people's behavior and intentions through their physiological signals, including eye gaze and EEG data.  <br/>
-              Worked on quantifying the probability of users noticing the movement inconsistency and redirection in virtual reality (output paper: IMWUT' 24, CHI '25).
+              Worked on quantifying the probability of users noticing the movement inconsistency and redirection in virtual reality (output paper: IMWUT' 22, CHI '25).
               
             </p>
 
