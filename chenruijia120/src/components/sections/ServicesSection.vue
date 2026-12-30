@@ -14,7 +14,7 @@
         </div>
       </div>
       <div class="teaching">
-        <h3>Teaching Assistant</h3>
+        <h3>Teaching</h3>
         <p>University of Wisconsin–Madison</p>
         <dl>
           <div v-for="course in courses" :key="course.code" class="course">
@@ -22,7 +22,12 @@
               <span>{{ course.code }}</span>
               {{ course.title }}
             </dt>
-            <dd>{{ course.terms.join(' · ') }}</dd>
+            <dd>
+              Teaching Assistant · {{ course.terms.join(' · ') }}
+            </dd>
+            <dd v-if="course.code === 'CS 620'">
+              Guest Lecturer on Accessibility · Nov 2026
+            </dd>
           </div>
         </dl>
       </div>
@@ -48,8 +53,8 @@ export default {
 <style scoped>
 .columns {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 4%;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 0%;
 }
 
 h3 {
