@@ -8,7 +8,7 @@
       </div>
       <p class="organization">{{ entry.organization }}</p>
       <p class="advisors">Advised by {{ entry.advisors }}</p>
-      <p>{{ entry.description }}</p>
+      <p class="description">{{ entry.description }}</p>
     </article>
   </section>
 </template>
@@ -45,6 +45,10 @@ export default {
   margin-bottom: 0.5rem;
   font-size: 0.95rem;
   color: var(--muted);
+}
+
+.description {
+  white-space: pre-line;
 }
 
 article + article {

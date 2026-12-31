@@ -24,6 +24,10 @@
       <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
     </noscript>
     <div id="app"></div>
+    <% const updated = new Date() %>
+    <footer class="container">
+      Last updated <time datetime="<%= updated.toISOString() %>"><%= updated.toLocaleDateString('en-US', { dateStyle: 'long' }) %></time>
+    </footer>
     <!-- built files will be auto injected -->
   </body>
 </html>

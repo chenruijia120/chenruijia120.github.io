@@ -1,9 +1,9 @@
 export const reviewing = [
-  { label: 'Journals', venues: ['IJHCI', 'TACCESS'] },
+  { label: 'Journals', venues: ['TACCESS', 'IJHCI'] },
   { label: '2027', venues: ['CHI'] },
-  { label: '2026', venues: ['UIST', 'NordiCHI', 'MobileHCI', 'CHI', 'ISMAR', 'CHI poster'] },
+  { label: '2026', venues: ['CHI', 'UIST', 'ISMAR', 'MobileHCI', 'NordiCHI', 'CHI poster'] },
   { label: '2025', venues: ['ICCV workshop', 'CSCW poster'] },
-  { label: '2024', venues: ['ISMAR', 'IMWUT', 'SIGGRAPH poster', 'CHI LBW'] },
+  { label: '2024', venues: ['IMWUT', 'ISMAR', 'SIGGRAPH poster', 'CHI LBW'] },
 ]
 
 export const volunteering = [

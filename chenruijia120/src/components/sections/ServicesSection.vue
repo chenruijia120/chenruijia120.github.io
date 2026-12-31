@@ -19,8 +19,7 @@
         <dl>
           <div v-for="course in courses" :key="course.code" class="course">
             <dt>
-              <span>{{ course.code }}</span>
-              {{ course.title }}
+              <span>{{ course.code }}</span> {{ course.title }}
             </dt>
             <dd>
               Teaching Assistant · {{ course.terms.join(' · ') }}
@@ -99,7 +98,8 @@ h3 {
   color: var(--heading);
 }
 .course span {
-  display: block;
+  white-space: nowrap;
+  margin-inline-end: 0.25rem;
 }
 .course dd {
   margin-top: 0.2rem;

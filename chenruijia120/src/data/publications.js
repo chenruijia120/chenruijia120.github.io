@@ -95,7 +95,7 @@ export default [
     authors: 'Zihan Fang, Janice Chung, Ruijia Chen, Marcia Barnes, Yuhang Zhao, Yu Huang',
     summary:
       'Conducted an eye-tracking study with 24 novice programmers to examine how dyslexia affects comprehension of code and English prose.',
-    tags: ['full', 'a11y'],
+    tags: ['full', 'a11y', 'gaze'],
     links: {
       Paper: 'https://dl.acm.org/doi/abs/10.1145/3832783.3834414',
     },
